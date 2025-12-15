@@ -1,0 +1,22 @@
+# Entorno virtual
+venv/
+
+# Archivos de Python compilados
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de modelos entrenados
+models/*.h5
+models/*.keras
+
+# Datos locales (si no quieres subir el dataset)
+data/
+
+# Configuraci?n de VS Code
+.vscode/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db

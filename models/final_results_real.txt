@@ -1,0 +1,13 @@
+RESULTADOS FINALES DEL MODELO (TEST REAL)
+==================================================
+Accuracy general: 91.6%
+Loss: 0.2778
+Total muestras test: 758
+
+Accuracy por clase:
+  paper: 97.84% (136/139)
+  plastic: 93.57% (451/482)
+  trash: 78.10% (107/137)
+
+Errores totales: 64/758 (8.4%)
+Mejora vs modelo anterior: +41.2%
